@@ -1,4 +1,12 @@
-# 旅游多人照片数据集（100 张）
+# 旅游多人照片数据集
+
+## 背景人物较分散的 50 张图片
+
+[浏览并下载这批 50 张图片](tourism_2k_sparse_background_50/) · [来源与许可清单](tourism_2k_sparse_background_50/sources.csv)
+
+这批图片已直接保存在仓库中，可通过 **Code → Download ZIP** 下载。50 张均已完整解码复查，实际短边均 ≥2048 像素。中心人物 1–5 人、全画面目视至少 20 人及背景较分散，沿用包内人工筛选记录；局部可能存在小组，未逐人标注。
+
+## 原有 100 张图片包
 
 [下载照片压缩包 tourism_2k_central_1to5.zip](https://github.com/zjsxlxcoming/food_images_datasets/releases/download/tourism-2k-100-central-1to5-20261130/tourism_2k_central_1to5.zip)
 
