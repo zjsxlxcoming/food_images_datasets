@@ -1,0 +1,235 @@
+[
+  {
+    "batch": "multiple",
+    "archive": "multiple_objects_100_dino_sam_annotations.zip",
+    "size": 30795904,
+    "sha256": "c906819e30524dc6d7ff300e35da6c6cc2b64424dc3706ccb1337ebef09d6aa0",
+    "parts": [
+      {
+        "path": "multiple_objects_100_dino_sam_annotations.zip.part0000",
+        "size": 2097152,
+        "sha256": "3ff007e38ddc0d1af79371f4d02c9132c214de763823bef5fe4ef7e95ebbd354",
+        "git_blob_sha": "c8a0e48613342d110229ff32c779f262c7514919",
+        "repository_path": "datasets/dino_sam_200/parts/multiple_objects_100_dino_sam_annotations.zip.part0000"
+      },
+      {
+        "path": "multiple_objects_100_dino_sam_annotations.zip.part0001",
+        "size": 2097152,
+        "sha256": "3662a7484fabd3e453c9a08164f21c0ff9608195934855cdae8aa7e1e61c22fa",
+        "git_blob_sha": "16ae098da3f7ed9cb868291dd7443f7dadc1832a",
+        "repository_path": "datasets/dino_sam_200/parts/multiple_objects_100_dino_sam_annotations.zip.part0001"
+      },
+      {
+        "path": "multiple_objects_100_dino_sam_annotations.zip.part0002",
+        "size": 2097152,
+        "sha256": "8e79e8e761e336a904c8714d9eb1006af7a23cc6c76137882b465e40fea72ab6",
+        "git_blob_sha": "ce6ce581b7ff140910c7111d3bd63d27b4a46ca6",
+        "repository_path": "datasets/dino_sam_200/parts/multiple_objects_100_dino_sam_annotations.zip.part0002"
+      },
+      {
+        "path": "multiple_objects_100_dino_sam_annotations.zip.part0003",
+        "size": 2097152,
+        "sha256": "c3a020ccdab66247cb8de06496ed2e6792bcad9389a826875a96c320b471d269",
+        "git_blob_sha": "2a5e814ed07e6917c6bfc95a7ccb57be0e7a9de6",
+        "repository_path": "datasets/dino_sam_200/parts/multiple_objects_100_dino_sam_annotations.zip.part0003"
+      },
+      {
+        "path": "multiple_objects_100_dino_sam_annotations.zip.part0004",
+        "size": 2097152,
+        "sha256": "e36ffc9e597c79e4260c0f3b4f7f90003e6843ad4cfff6d86512ea1151fcc752",
+        "git_blob_sha": "6ed5732e48bd85c4254b1ee60f54a3900c852fed",
+        "repository_path": "datasets/dino_sam_200/parts/multiple_objects_100_dino_sam_annotations.zip.part0004"
+      },
+      {
+        "path": "multiple_objects_100_dino_sam_annotations.zip.part0005",
+        "size": 2097152,
+        "sha256": "826442fde4a1bbd5e9042686f083dae36ce588d544ff52cf6b8bb8efeedda3f1",
+        "git_blob_sha": "db51c2881ca395dd8229f4077dd00a9ea12229cf",
+        "repository_path": "datasets/dino_sam_200/parts/multiple_objects_100_dino_sam_annotations.zip.part0005"
+      },
+      {
+        "path": "multiple_objects_100_dino_sam_annotations.zip.part0006",
+        "size": 2097152,
+        "sha256": "a063658c56c4988bd7e9578443e6ff12e6909bc685ce3a6a355be8a09531c3d2",
+        "git_blob_sha": "95365d3c137ce028d9d037b5fb79319b18cfd41b",
+        "repository_path": "datasets/dino_sam_200/parts/multiple_objects_100_dino_sam_annotations.zip.part0006"
+      },
+      {
+        "path": "multiple_objects_100_dino_sam_annotations.zip.part0007",
+        "size": 2097152,
+        "sha256": "c56b15a843c4fcdadf02fc1a4e4f02cede614d0aa2bf6011a09f1adc02b05246",
+        "git_blob_sha": "0a48a48512355ee298dfa181a92a9a74e301fd8b",
+        "repository_path": "datasets/dino_sam_200/parts/multiple_objects_100_dino_sam_annotations.zip.part0007"
+      },
+      {
+        "path": "multiple_objects_100_dino_sam_annotations.zip.part0008",
+        "size": 2097152,
+        "sha256": "dde8912e147f6d1652d8e36452d0c01aba535d9b4e784bd080a083c209670bae",
+        "git_blob_sha": "2c1400a500379c4c37d9c05aaaa962da3f505f8f",
+        "repository_path": "datasets/dino_sam_200/parts/multiple_objects_100_dino_sam_annotations.zip.part0008"
+      },
+      {
+        "path": "multiple_objects_100_dino_sam_annotations.zip.part0009",
+        "size": 2097152,
+        "sha256": "a6f9bb1c6fafbeeb772275484a698d3230e1b5a05aef207847cee6dd5c3549ff",
+        "git_blob_sha": "955e8a98f1009e21978cf76d7a2d30bec6030a0d",
+        "repository_path": "datasets/dino_sam_200/parts/multiple_objects_100_dino_sam_annotations.zip.part0009"
+      },
+      {
+        "path": "multiple_objects_100_dino_sam_annotations.zip.part0010",
+        "size": 2097152,
+        "sha256": "566fdd41ff6ba7d3ce884c0ceb5d3a565b0be9a50ef8cd8d8522f2886c6b7450",
+        "git_blob_sha": "1ed7df150aef4c529ba2a3c8015f4b159d8d7bce",
+        "repository_path": "datasets/dino_sam_200/parts/multiple_objects_100_dino_sam_annotations.zip.part0010"
+      },
+      {
+        "path": "multiple_objects_100_dino_sam_annotations.zip.part0011",
+        "size": 2097152,
+        "sha256": "4b8d72cbb17b9be82517bbbd2e0e1c08578fe3b717b265accc5c1e201c5d0dfa",
+        "git_blob_sha": "b9a04d8416ca70e97c143f9532d4b74ea64d1927",
+        "repository_path": "datasets/dino_sam_200/parts/multiple_objects_100_dino_sam_annotations.zip.part0011"
+      },
+      {
+        "path": "multiple_objects_100_dino_sam_annotations.zip.part0012",
+        "size": 2097152,
+        "sha256": "643f7b3e6c5f75f259f8e979535b1e46b4fd5056ce57f3954ef6ce554cbfdb48",
+        "git_blob_sha": "587bcbd79a53c72f872042628e80c313e3d24974",
+        "repository_path": "datasets/dino_sam_200/parts/multiple_objects_100_dino_sam_annotations.zip.part0012"
+      },
+      {
+        "path": "multiple_objects_100_dino_sam_annotations.zip.part0013",
+        "size": 2097152,
+        "sha256": "c6d3496fc5b2f0d6562744f5542cb7fae01eca2bd19601636b7c2fc994f6b0b1",
+        "git_blob_sha": "578985bdbf95608795702a5563c3dc5c4b1ac994",
+        "repository_path": "datasets/dino_sam_200/parts/multiple_objects_100_dino_sam_annotations.zip.part0013"
+      },
+      {
+        "path": "multiple_objects_100_dino_sam_annotations.zip.part0014",
+        "size": 1435776,
+        "sha256": "75f01714e5318cddf7eebe3c11b2e329cb24df878ddabecfa6390c07d099e5ed",
+        "git_blob_sha": "c083d3b126259cd5bf6ae309b715fbc8fe74d59f",
+        "repository_path": "datasets/dino_sam_200/parts/multiple_objects_100_dino_sam_annotations.zip.part0014"
+      }
+    ]
+  },
+  {
+    "batch": "central",
+    "archive": "textured_central_100_dino_sam_annotations.zip",
+    "size": 31631000,
+    "sha256": "f492226ac4b8938db842d80830fec5a32edef0f6d48b504626ddebdb70e26e7f",
+    "parts": [
+      {
+        "path": "textured_central_100_dino_sam_annotations.zip.part0000",
+        "size": 2097152,
+        "sha256": "b1bd00c5fe2d77327a6773684f7176b854b4607ab573e61b4f0740395b870f4c",
+        "git_blob_sha": "ba2ccecb2af3aa65c9215522fadb7bd080834511",
+        "repository_path": "datasets/dino_sam_200/parts/textured_central_100_dino_sam_annotations.zip.part0000"
+      },
+      {
+        "path": "textured_central_100_dino_sam_annotations.zip.part0001",
+        "size": 2097152,
+        "sha256": "1ae5aa79b05420e24b910993381f577bb7e3e8723e80d4e0f650dc511cf8db39",
+        "git_blob_sha": "921c028dc36ee7f4225077789c65b82b8002285e",
+        "repository_path": "datasets/dino_sam_200/parts/textured_central_100_dino_sam_annotations.zip.part0001"
+      },
+      {
+        "path": "textured_central_100_dino_sam_annotations.zip.part0002",
+        "size": 2097152,
+        "sha256": "eb7b3101b67cfd95ed4cd8c91e2872797b7b5f26d07a7d03bbded904e61df5ce",
+        "git_blob_sha": "32a18262fd13f2c4868fea5f8fe36338e76620f2",
+        "repository_path": "datasets/dino_sam_200/parts/textured_central_100_dino_sam_annotations.zip.part0002"
+      },
+      {
+        "path": "textured_central_100_dino_sam_annotations.zip.part0003",
+        "size": 2097152,
+        "sha256": "8e241e40fcbf1312e43907ad9bea697a49a3deb2535def2f7dfecace719c5ebe",
+        "git_blob_sha": "26651912a87c655adf7f3d178a2609caa396ae46",
+        "repository_path": "datasets/dino_sam_200/parts/textured_central_100_dino_sam_annotations.zip.part0003"
+      },
+      {
+        "path": "textured_central_100_dino_sam_annotations.zip.part0004",
+        "size": 2097152,
+        "sha256": "8fa7bfa7258fd4aff6214b267cd6082be550d898a97476e78e3d1b63b5fb6cac",
+        "git_blob_sha": "0bf301dd2b9ab0c9427a4fdef37c7a7c66e75d85",
+        "repository_path": "datasets/dino_sam_200/parts/textured_central_100_dino_sam_annotations.zip.part0004"
+      },
+      {
+        "path": "textured_central_100_dino_sam_annotations.zip.part0005",
+        "size": 2097152,
+        "sha256": "22e6521feb760b60b6cf9caebffa0049a11fc770b643053bb3fcd07c111967a4",
+        "git_blob_sha": "bed852d7fba37765693d705c003ccb28c15ec5bd",
+        "repository_path": "datasets/dino_sam_200/parts/textured_central_100_dino_sam_annotations.zip.part0005"
+      },
+      {
+        "path": "textured_central_100_dino_sam_annotations.zip.part0006",
+        "size": 2097152,
+        "sha256": "9e81385d80b833388dc51cfbc9feff8a68391c3c948c090525e5cb2364773f14",
+        "git_blob_sha": "ba81252c38d80dbe9d898cad588b7a1373713dcb",
+        "repository_path": "datasets/dino_sam_200/parts/textured_central_100_dino_sam_annotations.zip.part0006"
+      },
+      {
+        "path": "textured_central_100_dino_sam_annotations.zip.part0007",
+        "size": 2097152,
+        "sha256": "9d5b905a6025d8bb7ea3573543065644414c6c4f9c0764719df4617e5a23f7fb",
+        "git_blob_sha": "58a8fb0547994498d76636a7fa597c7ee82c39ec",
+        "repository_path": "datasets/dino_sam_200/parts/textured_central_100_dino_sam_annotations.zip.part0007"
+      },
+      {
+        "path": "textured_central_100_dino_sam_annotations.zip.part0008",
+        "size": 2097152,
+        "sha256": "b0f4fdd28c6c84022d92d0bdedb0dff1e014a68624b451f783ab442d728ece6f",
+        "git_blob_sha": "c0e1529b35ff22e831bf2a1d25b4f35b6fc425bc",
+        "repository_path": "datasets/dino_sam_200/parts/textured_central_100_dino_sam_annotations.zip.part0008"
+      },
+      {
+        "path": "textured_central_100_dino_sam_annotations.zip.part0009",
+        "size": 2097152,
+        "sha256": "a0ba4e90424de1da48350cbc85eaf29fe1d37c457a7a44c570c16a4a88eed058",
+        "git_blob_sha": "a33256caceb45a787e8485f5bf1dd24d6165f4f0",
+        "repository_path": "datasets/dino_sam_200/parts/textured_central_100_dino_sam_annotations.zip.part0009"
+      },
+      {
+        "path": "textured_central_100_dino_sam_annotations.zip.part0010",
+        "size": 2097152,
+        "sha256": "e0d3d69ac2443ab516bfc23769d9f7d8b4450885d6834a348c1a8cda7c28de44",
+        "git_blob_sha": "266ce9e1180e8bfeb3f37de1c3fde5a5ce2dba78",
+        "repository_path": "datasets/dino_sam_200/parts/textured_central_100_dino_sam_annotations.zip.part0010"
+      },
+      {
+        "path": "textured_central_100_dino_sam_annotations.zip.part0011",
+        "size": 2097152,
+        "sha256": "8d07ebf9c3a520cde6268480a6559535da5bf1ac0e086068abe792b932b32e1b",
+        "git_blob_sha": "8980d93d6f6dbc68cedbd01b4324b55bb4339be8",
+        "repository_path": "datasets/dino_sam_200/parts/textured_central_100_dino_sam_annotations.zip.part0011"
+      },
+      {
+        "path": "textured_central_100_dino_sam_annotations.zip.part0012",
+        "size": 2097152,
+        "sha256": "92cdad25bc533d58c9f68065f672d9313aeedfbd97182f0b4688b4fe9b145b13",
+        "git_blob_sha": "3333d5ee708fdb7814a0e7674e074eb5d7eb06a9",
+        "repository_path": "datasets/dino_sam_200/parts/textured_central_100_dino_sam_annotations.zip.part0012"
+      },
+      {
+        "path": "textured_central_100_dino_sam_annotations.zip.part0013",
+        "size": 2097152,
+        "sha256": "64ae7c17af62372b34d43e7d818383ad941ca84e032899dfbcca6731bdb7dd5d",
+        "git_blob_sha": "e4fc30d11b418b60881f5e553817eb533e77760e",
+        "repository_path": "datasets/dino_sam_200/parts/textured_central_100_dino_sam_annotations.zip.part0013"
+      },
+      {
+        "path": "textured_central_100_dino_sam_annotations.zip.part0014",
+        "size": 2097152,
+        "sha256": "ba14c7a55ee03842ecb0dff30d49ea7374dfe0496c8e9d8f636c86468a08cb86",
+        "git_blob_sha": "7d5e84ab15e103d9c96dd97d59ea5bf64be02f97",
+        "repository_path": "datasets/dino_sam_200/parts/textured_central_100_dino_sam_annotations.zip.part0014"
+      },
+      {
+        "path": "textured_central_100_dino_sam_annotations.zip.part0015",
+        "size": 173720,
+        "sha256": "401985560bfceeada655de5854fc3a74bc98e7c1a687e3dd9457618fbe4c3e48",
+        "git_blob_sha": "42932515b0ca86ca9698db4de6377f132d7fc6b1",
+        "repository_path": "datasets/dino_sam_200/parts/textured_central_100_dino_sam_annotations.zip.part0015"
+      }
+    ]
+  }
+]

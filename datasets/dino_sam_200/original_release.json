@@ -1,0 +1,125 @@
+{
+  "release": "https://github.com/zjsxlxcoming/food_images_datasets/releases/tag/textured-objects-masks-200-20261203",
+  "assets": [
+    {
+      "name": "central_001_010.zip",
+      "url": "https://github.com/zjsxlxcoming/food_images_datasets/releases/download/textured-objects-masks-200-20261203/central_001_010.zip",
+      "size": 30651978,
+      "sha256": "b8d46063fa41da308589244fad2b11b4a53bb01f7f7ddbf3af127955163a45d2"
+    },
+    {
+      "name": "central_011_020.zip",
+      "url": "https://github.com/zjsxlxcoming/food_images_datasets/releases/download/textured-objects-masks-200-20261203/central_011_020.zip",
+      "size": 41961415,
+      "sha256": "d29e9060c98f814ad853d018e1894d723de63f19e49b135764238e163ed73038"
+    },
+    {
+      "name": "central_021_030.zip",
+      "url": "https://github.com/zjsxlxcoming/food_images_datasets/releases/download/textured-objects-masks-200-20261203/central_021_030.zip",
+      "size": 37551168,
+      "sha256": "7739951a403de20ce969fe23b51e60ac5616076e796f3873fede879c14f0d8ec"
+    },
+    {
+      "name": "central_031_040.zip",
+      "url": "https://github.com/zjsxlxcoming/food_images_datasets/releases/download/textured-objects-masks-200-20261203/central_031_040.zip",
+      "size": 27350927,
+      "sha256": "21cff390466f9e8da3a7e2f7b7480532eadaaf942a5d4901eee4c5f0ede93049"
+    },
+    {
+      "name": "central_041_050.zip",
+      "url": "https://github.com/zjsxlxcoming/food_images_datasets/releases/download/textured-objects-masks-200-20261203/central_041_050.zip",
+      "size": 36851234,
+      "sha256": "ac274bba53816c41de697c6d3a33aa48e2e52e2552d6c07fcb10ed36b4dff163"
+    },
+    {
+      "name": "central_051_060.zip",
+      "url": "https://github.com/zjsxlxcoming/food_images_datasets/releases/download/textured-objects-masks-200-20261203/central_051_060.zip",
+      "size": 35947714,
+      "sha256": "ce799eaaa46ac6750b300ec871caa3c89fe2ef45e6a64b995d8b769124ab1d5f"
+    },
+    {
+      "name": "central_061_070.zip",
+      "url": "https://github.com/zjsxlxcoming/food_images_datasets/releases/download/textured-objects-masks-200-20261203/central_061_070.zip",
+      "size": 28815581,
+      "sha256": "ed824f775a05339efaba6724044e780698cbfad7b8069f99027390a399f41923"
+    },
+    {
+      "name": "central_071_080.zip",
+      "url": "https://github.com/zjsxlxcoming/food_images_datasets/releases/download/textured-objects-masks-200-20261203/central_071_080.zip",
+      "size": 27997691,
+      "sha256": "bbb4e9e8fd0e7795df9f3b069c83ece918f4de80fcc2c48034964f90427971f2"
+    },
+    {
+      "name": "central_081_090.zip",
+      "url": "https://github.com/zjsxlxcoming/food_images_datasets/releases/download/textured-objects-masks-200-20261203/central_081_090.zip",
+      "size": 23872552,
+      "sha256": "cb7f41529d746ffdebd3b0d6a993bb483d07d8e774415276a1749b7d88a6f2d7"
+    },
+    {
+      "name": "central_091_100.zip",
+      "url": "https://github.com/zjsxlxcoming/food_images_datasets/releases/download/textured-objects-masks-200-20261203/central_091_100.zip",
+      "size": 31347812,
+      "sha256": "97b755fa0873ba80717c06fcb93a1cf83c9327eaeddbadcda2065ac37cc899ed"
+    },
+    {
+      "name": "multiple_001_010.zip",
+      "url": "https://github.com/zjsxlxcoming/food_images_datasets/releases/download/textured-objects-masks-200-20261203/multiple_001_010.zip",
+      "size": 28356630,
+      "sha256": "a5b99116f929df408d5443a8cb6f773f12bf3ab4c767bf84b8030718afcccca6"
+    },
+    {
+      "name": "multiple_011_020.zip",
+      "url": "https://github.com/zjsxlxcoming/food_images_datasets/releases/download/textured-objects-masks-200-20261203/multiple_011_020.zip",
+      "size": 32019127,
+      "sha256": "28018bfb7af2e6acdd01c2313344c9880dfd487eeb0c1be3dc88d0a4ff58eae2"
+    },
+    {
+      "name": "multiple_021_030.zip",
+      "url": "https://github.com/zjsxlxcoming/food_images_datasets/releases/download/textured-objects-masks-200-20261203/multiple_021_030.zip",
+      "size": 29747967,
+      "sha256": "b1c96399f14cc965e139d458537065d42e9c0e9bff01a84c81b980a0bc078d3a"
+    },
+    {
+      "name": "multiple_031_040.zip",
+      "url": "https://github.com/zjsxlxcoming/food_images_datasets/releases/download/textured-objects-masks-200-20261203/multiple_031_040.zip",
+      "size": 28163909,
+      "sha256": "31be64b4dedc8eb4462913ea2cef765291257c684d573911620f80b8cdf38c57"
+    },
+    {
+      "name": "multiple_041_050.zip",
+      "url": "https://github.com/zjsxlxcoming/food_images_datasets/releases/download/textured-objects-masks-200-20261203/multiple_041_050.zip",
+      "size": 33715165,
+      "sha256": "25046e0ab8b1badcc5d47a7ac8f960896e22896c640e68bcc6ffbb1415829ed1"
+    },
+    {
+      "name": "multiple_051_060.zip",
+      "url": "https://github.com/zjsxlxcoming/food_images_datasets/releases/download/textured-objects-masks-200-20261203/multiple_051_060.zip",
+      "size": 29671211,
+      "sha256": "2a5d271c60cfb43353b8cc34dc99ab5754f5eca611946a326201d9671d9be7b7"
+    },
+    {
+      "name": "multiple_061_070.zip",
+      "url": "https://github.com/zjsxlxcoming/food_images_datasets/releases/download/textured-objects-masks-200-20261203/multiple_061_070.zip",
+      "size": 26001672,
+      "sha256": "59e5fa0656f1c1b91c441d2e1ac3376f774ad604b34fd8a9120b32a0237f76f3"
+    },
+    {
+      "name": "multiple_071_080.zip",
+      "url": "https://github.com/zjsxlxcoming/food_images_datasets/releases/download/textured-objects-masks-200-20261203/multiple_071_080.zip",
+      "size": 28819141,
+      "sha256": "d8dc9c8e1b56bcacdbd0b9fb9d330219552de1e135e4f017614c9d6f8f00d207"
+    },
+    {
+      "name": "multiple_081_090.zip",
+      "url": "https://github.com/zjsxlxcoming/food_images_datasets/releases/download/textured-objects-masks-200-20261203/multiple_081_090.zip",
+      "size": 32070186,
+      "sha256": "25cb7d1859c95712014d387fd032f6d176354bd76d9c32adfcc5e8851391f96a"
+    },
+    {
+      "name": "multiple_091_100.zip",
+      "url": "https://github.com/zjsxlxcoming/food_images_datasets/releases/download/textured-objects-masks-200-20261203/multiple_091_100.zip",
+      "size": 28644802,
+      "sha256": "dbe1c82b34374ddf0cbb85b8fcbcaa6f37118da25c3cf083dc70af489fbf93ae"
+    }
+  ]
+}
