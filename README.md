@@ -1,4 +1,11 @@
-# 旅游多人照片数据集
+# 图片与分割数据集
+
+## 最新：2048像素多目标 DINO + SAM 分割（200张）
+
+[打开结果与下载说明](datasets/multi_object_2048_dino_sam_200/) · [预览](datasets/multi_object_2048_dino_sam_200/previews/) · [来源清单](datasets/multi_object_2048_dino_sam_200/sources.csv)
+
+含200张原图、734个目标/区域mask、合并mask、实例图及标注记录。完整结果以87个分卷保存在仓库中，运行目录内的 `restore.py` 即可合并、校验并解压；也支持 `--download` 自动补齐分卷。
+
 
 ## 背景人物较分散的 50 张图片
 
