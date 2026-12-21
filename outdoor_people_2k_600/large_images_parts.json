@@ -1,0 +1,65 @@
+[
+  {
+    "path": "batch_03/images/TcmXOoVd6RI.jpg",
+    "parts": [
+      "batch_03/images/TcmXOoVd6RI.jpg.part001",
+      "batch_03/images/TcmXOoVd6RI.jpg.part002",
+      "batch_03/images/TcmXOoVd6RI.jpg.part003"
+    ],
+    "sha256": "04f08928bf9c3625587892de4f4ef1e16749c5c8bc7c63268f33f1bc23c61599"
+  },
+  {
+    "path": "batch_04/images/GJiHWVRm3sc.jpg",
+    "parts": [
+      "batch_04/images/GJiHWVRm3sc.jpg.part001",
+      "batch_04/images/GJiHWVRm3sc.jpg.part002",
+      "batch_04/images/GJiHWVRm3sc.jpg.part003"
+    ],
+    "sha256": "c4992e878b10ccfc2938693a54db00b43b49596c4a94828d2f2c6e958855fb01"
+  },
+  {
+    "path": "batch_05/images/hhFmy6h9bLk.jpg",
+    "parts": [
+      "batch_05/images/hhFmy6h9bLk.jpg.part001",
+      "batch_05/images/hhFmy6h9bLk.jpg.part002",
+      "batch_05/images/hhFmy6h9bLk.jpg.part003"
+    ],
+    "sha256": "7c76debf523fee05fc06ba8c60e69f208ac45acafd0f20b58cc2887513f4547d"
+  },
+  {
+    "path": "batch_05/images/dF0ja8jA8yA.jpg",
+    "parts": [
+      "batch_05/images/dF0ja8jA8yA.jpg.part001",
+      "batch_05/images/dF0ja8jA8yA.jpg.part002",
+      "batch_05/images/dF0ja8jA8yA.jpg.part003"
+    ],
+    "sha256": "97257814c7392d1c2996a7c7a91f52f0a444c4b0d667322f8f951c74547d4156"
+  },
+  {
+    "path": "batch_05/images/dYJYDKX0D6E.jpg",
+    "parts": [
+      "batch_05/images/dYJYDKX0D6E.jpg.part001",
+      "batch_05/images/dYJYDKX0D6E.jpg.part002",
+      "batch_05/images/dYJYDKX0D6E.jpg.part003"
+    ],
+    "sha256": "8d463186b8809690d3625a5ae66ab71e12973898e2bf1a6a108bd1356122ab92"
+  },
+  {
+    "path": "batch_06/images/zO0le9E7Ono.jpg",
+    "parts": [
+      "batch_06/images/zO0le9E7Ono.jpg.part001",
+      "batch_06/images/zO0le9E7Ono.jpg.part002",
+      "batch_06/images/zO0le9E7Ono.jpg.part003"
+    ],
+    "sha256": "1452de697435421beb46808a71e24be6aa32e1ab85c4e8e3978c4b21ba841fe7"
+  },
+  {
+    "path": "batch_07/images/HihzMlGDNh0.jpg",
+    "parts": [
+      "batch_07/images/HihzMlGDNh0.jpg.part001",
+      "batch_07/images/HihzMlGDNh0.jpg.part002",
+      "batch_07/images/HihzMlGDNh0.jpg.part003"
+    ],
+    "sha256": "d4fa613d70be421d3d41776f5072acf0e7b33ff54d33ccba7a714787b97aa3e3"
+  }
+]
